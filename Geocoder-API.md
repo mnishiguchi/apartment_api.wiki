@@ -1,5 +1,3 @@
-## Geocoder API
-
 #### Autocomplete
 - `/v1/autocomplete`
 
